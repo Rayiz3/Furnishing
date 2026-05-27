@@ -1,0 +1,27 @@
+[project]
+name = "furnishing"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "accelerate>=1.13.0",
+    "diffusers>=0.37.1",
+    "dotenv>=0.9.9",
+    "langchain-openai>=1.2.2",
+    "langgraph>=1.2.1",
+    "logging>=0.4.9.6",
+    "onnxruntime>=1.26.0",
+    "opencv-python>=4.13.0.92",
+    "pydantic>=2.13.4",
+    "python-dotenv>=1.2.2",
+    "pyyaml>=6.0.3",
+    "rembg>=2.0.69",
+    "torch>=2.6.0",
+    "torchaudio>=2.6.0",
+    "torchvision>=0.21.0",
+    "transformers>=5.9.0",
+]
+
+[[tool.uv.index]]
+url = "https://download.pytorch.org/whl/cu124"

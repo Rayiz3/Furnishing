@@ -1,0 +1,73 @@
+path:
+  input: "inputs"
+  intermediate: "logs"
+  reference: "references"
+  output: "outputs"
+
+prompts:
+  background: "A realistic interior background, matches the perspective and scale of the furniture silhouette, photorealistic, "
+
+  harmonize:
+    pos: "Preserve the exact furniture geometry and design. Harmonize the lighting and color of the foreground furniture with the background, creating a cohesive and natural look. The furniture should blend seamlessly with the background, matching the lighting direction, intensity, and color temperature. Rearrange and reposition elements: objects that should be in front of the furniture must appear in the foreground"
+    
+    neg: "Mismatched lighting, inconsistent color temperature, harsh shadows, unrealistic reflections, changed design, deformed furniture, different cabinet, extra shelves, warped geometry"
+
+  home:
+    common: "Preserve the exact furniture geometry and design. Close-up interior view, minimal interior, soft diffused lighting, bright exposure, studio lighting, organized tidy space, no clutter, professional catalog photography"
+
+    neg: "strong shadows on walls, dark corners, uneven lighting, people, animals, cluttered, busy patterns, black background, dark background, ceiling, "
+
+    1: 
+      pos: "Modern white living room, pure matte walls, large windows with daylight, wooden coffee table, minimal decor, spacious open layout, zen atmosphere"
+      
+      obj: "Add white ceramic vase, simple white pottery, 2-3 white ceramic pieces neatly arranged, minimal kitchen items, clean white dishes to the furniture, simple geometric shapes."
+    2: 
+      pos: "Warm wood study room, oak wall paneling, wooden shelving, ivory beige walls, LED shelf lighting, minimal books and ceramics, cozy, sophisticated, wood grain texture, warm 3500K lighting"
+
+      obj: "Add neutral tone books standing upright,   minimal study room styling, warm beige and wood tones, organized display, soft warm lighting."
+
+  sns:
+    common: "Preserve the exact furniture geometry and design. Bright modern interior, natural dim light, soft shadows, Instagram-worthy composition, lifestyle photography, cozy atmosphere, organized space, "
+
+    neg: "harsh shadows, cluttered space, overly staged, fake studio lighting, busy patterns, commercial catalog look, ceiling visible, unrealistic colors, oversaturated, HDR effect, low quality, blurry"
+
+    1: 
+      pos: "Cozy newlywed kitchen corner, warm beige and white tones, morning natural light through window, Scandinavian style, breakfast bar with ceramic dishes and small plants, modern integrated appliances, couple's first home aesthetic, "
+
+      obj: "Place objects on the countertop surface of the cabinet: two white ceramic mugs side by side, a small potted succulent, a modern stainless steel kettle, one or two neatly folded pastel kitchen towels, minimalist salt and pepper shakers."
+    
+    2: 
+      pos: "Unmanned retail corner, modern retail display shelving with small lifestyle products, boutique shop aesthetic, cozy independent store vibe, soft ambient retail lighting, "
+
+      obj: "Add self-service kiosk device mainly and curated lifestyle products on wooden shelves - small potted plants, scented candles in glass jars, minimalist stationery items, ceramic coffee mugs, small decorative objects, indie brand packaging visible, price tags on products,"
+
+  shortform:
+    common: "Preserve the exact furniture geometry and design. No people, bright modern interior, soft shadows, Instagram-worthy composition, lifestyle photography, cozy atmosphere, organized space, "
+
+    neg: "consistent lighting, harsh shadows, cluttered space, overly staged, fake studio lighting, busy patterns, commercial catalog look, ceiling visible, unrealistic colors, oversaturated, HDR effect, low quality, blurry"
+
+    1: 
+      pos: "Cozy newlywed kitchen corner, warm beige and white tones, morning natural light through window, Scandinavian style minimal decor, spacious open layout, zen atmosphere "
+
+      obj: "Add white ceramic vase, simple white pottery, 2-3 white ceramic pieces neatly arranged, minimal kitchen items, clean white dishes to the furniture, simple geometric shapes."
+
+      frame1: "Change time: Morning. White ceramic cup and saucer, white toaster nearby, warm golden sunlight, cozy morning atmosphere, empty focused composition, soft shadows from window"
+
+      frame2: "Change time: Daytime. White dishes and glasses arranged on open shelf, neutral tone table with water bottle, clean organized counter, minimal items on display, neutral daytime ambiance, focused product area"
+
+      frame3: "Change time: Afternoon. Beige ceramic mug with tea, open book on counter, soft warm lighting, cozy reading nook aesthetic, peaceful afternoon mood, organized minimal arrangement, soft shadows"
+
+      frame4: "Change time: Night. Wine glass and cheese board on counter, warm ambient lighting, evening cozy atmosphere, intimate evening mood, organized display, soft focus background"
+    
+    2: 
+      pos: "Unmanned retail corner, modern retail display shelving with small lifestyle products, boutique shop aesthetic, cozy independent store vibe, soft ambient retail lighting, "
+
+      obj: "Add self-service kiosk device mainly and curated lifestyle products on wooden shelves - small potted plants, scented candles in glass jars, minimalist stationery items, ceramic coffee mugs, small decorative objects, indie brand packaging visible, price tags on products,"
+
+      frame1: "Close-up of white fluted cabinet door, vertical ribbed texture clearly visible, soft diffused lighting highlighting door pattern, sharp focus on texture. A right side door is opened, fill the inside space at the bottom shelves with stuffs"
+
+      frame2: "Close-up of cable hole with white grommets, organized white power cable threading through, clean cable management detail, soft lighting showing grommet clearly, organized functional detail, put the electric deivces nearby."
+
+      frame3: "Close-up of shelf interior, white and wood tone shelving brackets visible, empty organized compartment, clean spacing, soft even lighting, functional storage display"
+
+      frame4: "Fully styled furniture with organized white ceramics on shelves, clean beige accessories, warm wood accents, complete storage solution displayed, product showcase photography, minimalist organized aesthetic"
